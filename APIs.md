@@ -9,14 +9,14 @@
 
 - queue/stack/priority queue: length of the queue
 - capped queue/stack/priority queue: error code if the queue was full or lacked of positions, else length of the queue
-- overflow-able capped queue: a list like [length, [m1, m2]] contains length of the queue and the members been pushed out.
-- overflow-able capped priority queue: a list like [length, [(m1,s1),(m2,s2)]] contains length of the queue and the overflowed members been pushed out with their scores.   
+- overflow-able capped queue: a **list** like [length, [m1, m2]] contains length of the queue and the members been pushed out.
+- overflow-able capped priority queue: a **list** like [length, [(m1,s1),(m2,s2)]] contains length of the queue and the overflowed members been pushed out with their scores.   
 
 ## pop(count=1)
 
 ### param ``count``
 
-Indicate how many members to pop
+How many members to pop
 
 ### return value
 
@@ -41,17 +41,17 @@ Indicate how many members to pop
 
 The member would be pushed into the queue only if it was not already inside. 
 
-- queue/stack: a list like [int, bool] contains length of queue and a bool which indicates the member been pushed into or not. 
+- queue/stack: a **list** like [**int**, **bool**] contains length of queue and a **bool** which indicates the member been pushed into or not. 
 - capped queue/stack: error code if the queue was full or lacked of positions, otherwise the same to queue/stack.
-- overflow-able queue: a list like [int, list, bool], similar to push of overflow-able queue except that the bool indicates the member been pushed into or not. 
+- overflow-able queue: a **list** like [**int**, **list**, **bool**], similar to push of overflow-able queue except that the **bool** indicates the member been pushed into or not. 
 
 ## push_ni(member, score)
 
 The member would be pushed into the queue only if it was not already inside. 
 
-- priority queue: a list like [int, bool] contains length of queue and a flag which indicates the member been pushed into or not. 
+- priority queue: a **list** like [**int**, **bool**] contains length of queue and a flag which indicates the member been pushed into or not. 
 - capped priority queue: error code if the queue was full or lacked of positions, otherwise the same to priority queue. 
-- overflow-able priority queue: a list like [int, list, bool], similar to push of overflow-able priority queue except that the bool indicates the member been pushed into or not. 
+- overflow-able priority queue: a **list** like [**int**, **list**, **bool**], similar to push of overflow-able priority queue except that the **bool** indicates the member been pushed into or not. 
 
 ## indexofone(member)
 
@@ -59,9 +59,9 @@ Getting the index of the member.
 
 ### return value
 
-- As to queue/stack/deque, it returns the index of the member with 0-base. If the member not found, **None** would be returned. 
+- queue/stack/deque: the index of the member with 0-base. If the member not found, **None** would be returned. 
 
-- As to priority queue, it returns the rank of the member with 0-base. If the member not found, **None** would be returned. 
+- priority queue: the rank of the member with 0-base. If the member not found, **None** would be returned. 
 
 ## indexofmany(members)
 
@@ -77,15 +77,15 @@ A dict whose keys are members and values are their indexes.
 
 ### params ``start`` and ``end``
 
-- As to queue/stack/deque, ``start`` and ``end`` should be compatible with **Redis::LRANGE**
+- queue/stack/deque: ``start`` and ``end`` should be compatible with **Redis::LRANGE**
 
-- As to priority queue, ``start`` and ``end`` should be compatible with **Redis::ZRANGE**
+- priority queue: ``start`` and ``end`` should be compatible with **Redis::ZRANGE**
 
 ### return value
 
-- As to queue/stack/deque, a list composed of members.
+- queue/stack/deque: a **list** composed of members.
 
-- As to prority queue, a list composed of tuples and each tuple holds a (member, score) pair.
+- prority queue: a **list** composed of tuples and each tuple holds a (member, score) pair.
 
 ## length()
 
