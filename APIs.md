@@ -73,6 +73,6 @@ A dict whose keys are members and values are their indexes.
 
 Return the length of the queue.
 
-## destruct
+## destruct()
 
 Destruct the queue and the Redis item would be deleted.
