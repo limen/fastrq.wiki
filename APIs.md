@@ -37,7 +37,7 @@ The member would be pushed into the queue only if it was not already inside.
 
 ## indexofone(member)
 
-Getting the index of the member from queue.
+Getting the index of the member.
 
 ### return value
 
