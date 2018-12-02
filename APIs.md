@@ -76,3 +76,7 @@ Return the length of the queue.
 ## destruct()
 
 Destruct the queue and the Redis item would be deleted.
+
+## expire, expireat, pexpire, pexpireat, ttl, pttl
+
+The parameter(s) would be passed transparently to Redis client behind the scene.
