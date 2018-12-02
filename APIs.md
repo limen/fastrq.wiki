@@ -41,9 +41,9 @@ Getting the index of the member.
 
 ### return value
 
-- As to queue/stack/deque, it return the index of the member with 0-base. If the member not found, **None** would be returned. 
+- As to queue/stack/deque, it returns the index of the member with 0-base. If the member not found, **None** would be returned. 
 
-- As to priority queue, it return the rank of the member with 0-base. If the member not found, **None** would be returned. 
+- As to priority queue, it returns the rank of the member with 0-base. If the member not found, **None** would be returned. 
 
 ## indexofmany(members)
 
